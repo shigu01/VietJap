@@ -172,6 +172,7 @@ source .venv/bin/activate
 ```bash
 python -m pip install -r requirements.txt
 python manage.py migrate
+python manage.py loaddata fixtures/demo_data.json
 ```
 
 既存のDBに料理・食材データがある場合はそのまま利用できます。空のDBの場合は、管理者アカウントを `python manage.py createsuperuser` で作成し、管理画面（`/admin/`）から料理・食材・関連付けを登録してください。

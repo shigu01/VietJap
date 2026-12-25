@@ -1,0 +1,1686 @@
+[
+{
+  "model": "dish.dish",
+  "pk": 3,
+  "fields": {
+    "name": "Pho Bo (Beef Noodle Soup)",
+    "category": "Noodle",
+    "description": "Traditional Vietnamese beef noodle soup with aromatic broth, rice noodles, and fresh herbs. This iconic dish represents the heart of Vietnamese cuisine with its complex flavors and comforting warmth.",
+    "instructions": "Step 1: Char onion and ginger over open flame until blackened, then wash off charred skin.\r\n\r\nStep 2: Boil beef bones and brisket for 10 minutes, then drain and rinse.\r\n\r\nStep 3: Place bones, brisket, charred onion and ginger in a large pot with water.\r\n\r\nStep 4: Add spices (star anise, cinnamon, cloves, coriander) and simmer for 2 hours.\r\n\r\nStep 5: Season broth with fish sauce and salt to taste.\r\n\r\nStep 6: Cook rice noodles according to package directions.\r\n\r\nStep 7: Slice beef thinly and arrange with noodles in bowls.\r\n\r\nStep 8: Pour hot broth over noodles and beef.\r\n\r\nStep 9: Serve with fresh herbs, bean sprouts, lime wedges, and sauces.",
+    "notes": "1. The key is in the broth - simmer slowly for deep flavor\r\n\r\n2. Char the aromatics well for authentic taste\r\n\r\n3. Use very thin beef slices so they cook in the hot broth\r\n\r\n4. Keep herbs and vegetables fresh and cold for contrast",
+    "image": "dish/Vietnam-Pho-Bo-Hanoi3-9277-2.webp"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 4,
+  "fields": {
+    "name": "Banh Mi (Vietnamese Sandwich)",
+    "category": "Cake",
+    "description": "Crispy baguette filled with Vietnamese cold cuts, pâté, vegetables, and fresh herbs. A perfect fusion of French colonial influence and Vietnamese flavors.",
+    "instructions": "Step 1: Slice baguettes lengthwise, leaving one side attached.\r\n\r\nStep 2: Spread mayonnaise on both sides of the bread.\r\n\r\nStep 3: Apply a thin layer of pâté on one side.\r\n\r\nStep 4: Layer Vietnamese ham and headcheese.\r\n\r\nStep 5: Add pickled carrots and daikon, cucumber slices.\r\n\r\nStep 6: Top with fresh cilantro and sliced jalapeños.\r\n\r\nStep 7: Drizzle with Maggi seasoning sauce.\r\n\r\nStep 8: Close sandwich and serve immediately.",
+    "notes": "1. Use fresh, crusty Vietnamese baguettes for best results\r\n\r\n2. Balance is key - don't overfill the sandwich\r\n\r\n3. Make pickled vegetables a day ahead for better flavor\r\n\r\n4. Serve immediately to maintain bread crispiness",
+    "image": "dish/Banh-mi-sai-gon.webp"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 5,
+  "fields": {
+    "name": "Banh Chuoi (Banana Cake)",
+    "category": "Cake",
+    "description": "Banana Cake is a classic Vietnamese dessert with a naturally golden color and a unique chewy texture. It features sweet, tender banana pieces throughout. The cake is served with a rich, creamy coconut sauce, often garnished with toasted sesame seeds or crushed peanuts. This combination of sweet banana, rich coconut, and chewy cake creates a memorable flavor, making it a perfect treat for gatherings.",
+    "instructions": "Step 1: In a large bowl, add tapioca starch, rice flour, sugar, vanilla sugar, salt, warm water, and food coloring. Whisk well until all ingredients are combined smoothly.\r\n\r\nStep 2: Take 3 of the 4 plantains, cut off the ends, and remove the skins. Cut each plantain into 4 equal pieces. Place each piece on a plate and press firmly to flatten. Transfer the smashed plantains into the batter. Dunk them fully in the batter, stir gently, and let rest for 30 minutes.\r\n\r\nStep 3: Cut off the ends, remove the skin, and slice the plantain at a slight angle into ⅛-inch thick slices.\r\n\r\nStep 4: Generously coat two 9-inch round pans with non-stick cooking spray. Using a slotted spoon, transfer the smashed plantains from the batter into the pans, dividing evenly. Stir the batter to mix well again and pour evenly into both pans. Top each cake with the sliced plantain pieces.\r\n\r\nStep 5: Bring water in the steamer basin to a rapid boil, then reduce to low heat. Place both cakes into the steamer trays and steam for 20 minutes. Remove from the steamer and let cool for 1 hour.\r\n\r\nStep 6: Soak tapioca pearls in warm water for 5 minutes, then drain.\r\n\r\nStep 7: Mix rice flour with 1 Tbsp water until smooth. In a saucepan, combine coconut milk, sugar, salt, water, and the rice flour mixture. Stir until the sugar dissolves.\r\n\r\nStep 8: Add the soaked tapioca pearls and mix gently. Cook over Medium Low, stirring every minute until the sauce starts to bubble. Reduce to Low heat and continue cooking for 8 minutes, stirring every minute. Turn off heat and let cool for 20 minutes.\r\n\r\nStep 9: Cut the banana cake into small pieces and place on dessert plates. Spoon a generous amount of coconut sauce over the cake. Sprinkle with crushed roasted peanuts.",
+    "notes": "1. Bananas: For a chewy texture, use ripe plantains with black spots on the skin that are firm but slightly soft. Regular bananas can be used as a substitute.\r\n\r\n2. Preparation: Smash the plantains before adding them to the batter to improve the cake's texture.\r\n\r\n3. Steaming: Steam on low heat to prevent the cake from deflating. To prevent water from dripping, wrap the lid in a towel or wipe it every 10 minutes. The cake is done when it looks translucent and a toothpick comes out clean.\r\n\r\n4. Coconut Sauce: Stir the sauce constantly to prevent the tapioca from sticking. Cook slowly for a thick sauce. Use 1/3 cup of water for an even thicker consistency.\r\n\r\n5. Storage: Store leftovers in the fridge. Reheat the cake in the microwave for 15-20 seconds. Reheat the sauce by adding hot water and microwaving for 30 seconds.",
+    "image": "dish/Banh-Chuoi.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 6,
+  "fields": {
+    "name": "Banh Flan (Vietnamese Caramel)",
+    "category": "Cake",
+    "description": "Vietnamese Crème Caramel (Bánh Flan) is a smooth and delicate custard dessert with a layer of caramel on top. Inspired by French cuisine, this treat combines egg yolks, milk, and sugar to create a creamy, melt-in-your-mouth texture, complemented by the sweetness of caramel. Steamed until perfectly set, it offers a light and refined finish to any meal.",
+    "instructions": "Step 1: Make the Caramel\r\nIn a small pot, combine sugar with 50 mL water and place over medium heat. Do not stir with utensils—gently swirl the pot occasionally to ensure even heating. When the sugar turns light yellow, carefully add 40 mL water and continue swirling. Cook until the caramel becomes a rich dark orange color, then immediately remove from heat. Pour caramel evenly into the bottom of each ramekin and let set while preparing custard.\r\n\r\nStep 2: Make the Custard\r\nCrack 5 eggs, separating 5 yolks and 4 whites. Beat yolks gently in one direction until smooth (do not overbeat). In another bowl, beat the egg whites gently, then add yolks and mix gently. In a pot, combine half-and-half and condensed milk. Heat over medium heat, stirring gently until hot but not boiling. Gradually pour the hot milk into the egg mixture, stirring gently to avoid bubbles. Strain the mixture through a fine mesh sieve for a smooth texture. Pour the custard mixture into the ramekins over the hardened caramel.\r\n\r\nStep 3: Steam the Flan\r\nArrange ramekins in a deep baking pan. Cover each ramekin to prevent water drips. Add hot water to the baking pan until halfway up the ramekins (water bath). Preheat oven to 150 °C (300 °F) and bake for 1 hour 30 minutes, or until set. Test doneness with a toothpick—if it comes out clean, the flan is ready. Remove ramekins and cool at room temperature for 10 minutes. Transfer to refrigerator and chill for at least 2 hours.\r\n\r\nStep 4: Serve\r\nRun a small knife around the inside edge of each ramekin. Invert onto a serving plate so the flan slides out and the caramel sauce drizzles over. Enjoy your smooth, creamy Bánh Flan!",
+    "notes": "1. Milk choice: Use half-and-half (half milk, half cream) for a creamier texture; you can substitute with unsweetened milk if preferred.\r\n\r\n2. Cooking time: Varies depending on method (oven or steamer) and ramekin size. This recipe’s method – Steamed in the oven with a water bath at 150 °C (300 °F), which takes longer than some other methods.\r\n\r\n3. Caramel caution: Watch the heat and cooking time closely: Overcooking → burnt, bitter flavour. Undercooking → pale colour, lacking caramel depth.\r\n\r\n4. Timing for caramel: Remove from heat at the exact right moment for a rich golden-brown colour.\r\nPouring caramel: Immediately pour into ramekins so it hardens before adding custard.\r\n\r\n5. Avoid liquid caramel in custard: If caramel stays liquid, it will mix with the custard and ruin the intended layered texture.",
+    "image": "dish/Banh-Flan.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 7,
+  "fields": {
+    "name": "Banh It (Steamed Dumplings)",
+    "category": "Cake",
+    "description": "Banh It is a traditional Vietnamese treat made from glutinous rice flour, giving it a soft and chewy texture. It can be filled with sweet mung bean paste or a savory mixture of minced pork, shrimp, and spices. Wrapped in banana leaves and steamed, it offers a fragrant aroma and a rich, comforting flavor that reflects the warmth of Vietnamese home cooking.",
+    "instructions": "Step 1: Make the Mashed Mung Bean\r\nRinse the mung beans in cold water 3 times until the water is mostly clear. Soak in cold water for 2 hours. Drain and transfer to a rice cooker. Add salt and water, spread evenly, and cook on the white rice setting. While hot, mash the cooked beans into a smooth paste. Set aside.\r\n\r\nStep 2: Make the Filling\r\nSeparate green onion roots from stems. Finely chop roots; chop stems and set aside for scallion oil. In a bowl, mix ground pork, half the chopped onion roots, half the shallots, salt, and ¼ tsp white pepper. Heat oil in a wok, stir-fry remaining onion roots and shallots for 15 seconds. Add seasoned pork, breaking up lumps, and cook until no longer pink (3–4 minutes). Add mashed mung bean, mix well, season with remaining ¼ tsp white pepper, and cook 1 more minute. Cool 5 minutes, then divide into 18 mounds. Roll into balls, cover with plastic wrap.\r\n\r\nStep 3: Make the Dumpling Dough\r\nHeat water in the microwave for 1 minute. In a mixing bowl, add glutinous rice flour, rice flour, and salt. Mix on Low speed for 15 seconds. Gradually add hot water while mixing. Scrape sides and continue mixing until a soft dough forms (about 2 minutes). Add 1 tsp oil, mix 20 seconds. Shape into a log (9×2 inches), cover, and rest 30 minutes. Cut into 18 equal pieces, covering them to prevent drying.\r\n\r\nStep 4: Assemble and Cook the Dumplings\r\nFlatten each dough piece to a 3-inch circle, thin at the edges. Place a filling ball in the center, wrap, pinch closed, and roll into a smooth ball. Bring a large pot of water to a boil, add 1 Tbsp oil, then add dumplings. Boil over Medium heat until they float (7–8 minutes), then cook 2 more minutes. Transfer to ice bath for 2 minutes, drain, and place on oiled plate. Brush with oil.\r\n\r\nStep 5: Make the Scallion Oil\r\nMix chopped green onion stems with oil, salt, and pepper. Cover with plastic wrap and microwave on High for 20 seconds.\r\n\r\nStep 6: Serve\r\nTop dumplings with scallion oil. Garnish with fried onions, toasted shrimp flakes, and carrot-radish pickles. Serve with fish sauce dipping sauce.",
+    "notes": "1. Make mung bean ahead: Prepare the mashed mung bean 1–2 days in advance and store in the fridge. If thick after chilling, mix in 2–3 Tbsp hot water until it becomes a thick paste again.\r\n\r\n2. Protein variations: Traditional recipe uses ground pork, but you can substitute chicken, turkey, or omit meat entirely and double the mung bean for a vegetarian option.\r\n\r\n3. Hot water for dough: Heat water to approx. 140°F (60°C). Prepare a little extra, but don’t add more than needed at first. If dough becomes sticky, sprinkle in more glutinous rice flour.\r\n\r\n4. Resting the dough: Cover dough completely during resting. Do not rest for over 1 hour or it may dry out. If dough cracks, massage with warm water for 15–20 seconds to rehydrate. If too soft and losing shape, add a little glutinous rice flour.\r\n\r\n5. Dough shaping tips: Smooth dough snugly around filling. Avoid overstretching or leaving air pockets, as these can cause dumplings to burst during boiling.\r\n\r\n6. Storage & reheating: Refrigerate leftovers and reheat in microwave (45 sec–1 min), steam, or boil (2 min). Freeze for up to 3 months.",
+    "image": "dish/Banh-it.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 8,
+  "fields": {
+    "name": "Banh Xeo (Crispy Pancake)",
+    "category": "Cake",
+    "description": "Banh xeo is a Vietnamese savory pancake made from rice flour, turmeric, and coconut milk, giving it a golden, crispy texture. It is typically filled with shrimp, pork, bean sprouts, and green onions. Served with fresh herbs and lettuce, it is eaten by wrapping pieces in greens. Dipped in sweet and tangy fish sauce, it offers a perfect balance of crunch and flavor",
+    "instructions": "Step 1: To make the nuoc cham, combine fish sauce, lime juice, water, sugar, chilli and garlic in a small bowl. Stir until sugar dissolves.\r\n\r\nStep 2: Stir the combined flour, coconut milk, water, turmeric, sugar and salt in a medium bowl. Season with white pepper. Cover and place in the fridge for 1 hour or overnight to rest.\r\n\r\nStep 3: Heat a 20cm (base measurement) non-stick frying pan over high heat. Add 1 tablespoon of oil and heat until just smoking. Stir-fry the onion and pork for 5 minutes or until golden. Transfer to a plate. Wipe the pan clean.\r\n\r\nStep 4: Lightly brush pan with one-quarter of remaining oil. Heat over medium-high heat until smoking. Add one-quarter of the flour mixture and tilt pan, swirling batter to cover base and slightly up the side. Cook for 5 minutes or until underside is golden. Place one-quarter of pork mixture and one-quarter of the prawn on half the pancake. Top with one-quarter of bean sprouts. Fold over to enclose. Transfer to a plate and cover with foil. Repeat with the remaining oil, flour mixture, pork mixture, prawn and bean sprouts. Cut each pancake into quarters and serve with lettuce and mint.",
+    "notes": "1. Batter Consistency: Ensure the batter is slightly runny for a thin, crispy texture.\r\n\r\n2. Pan Heat: Use a well-heated, lightly oiled non-stick pan to achieve an even golden crust.\r\n\r\n3. Filling Choices: Adjust fillings to local availability — shrimp, pork, bean sprouts, or vegetarian options work well.\r\n\r\n4. Serving Style: Serve immediately with fresh herbs and lettuce, dipped in sweet-sour fish sauce for the best taste.\r\n\r\n5. Ingredient Substitution: If turmeric powder is unavailable, use curry powder for color and aroma.\r\nCrisp Maintenance: Keep pancakes uncovered before serving to avoid steam softening the crust.",
+    "image": "dish/Banh-xeo.jpeg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 9,
+  "fields": {
+    "name": "Bun Bo Hue (Spicy Beef Noodle)",
+    "category": "Noodle",
+    "description": "Bun Bo Hue is a famous Vietnamese noodle soup known for its bold and spicy flavors. Originating from Hue, the former imperial capital, it features tender beef slices, pork, and thick round rice noodles in a rich lemongrass-infused broth. The soup is typically served with fresh herbs, lime, and chili for extra aroma and heat. Its balance of spicy, sour, salty, and umami flavors makes it a beloved dish across Vietnam and beyond.",
+    "instructions": "Step 1: Clean the bones and meat\r\nIn a large pot, add pork knuckles, shanks, and tendon. Cover with water, bring to a boil, and cook 5–7 minutes until impurities rise. Drain, rinse well, and tie pork shank for easier slicing.\r\n\r\nStep 2: Prepare the stock \r\nClean pot, return meat, and add 5 quarts water. Smash lemongrass and tie with twine. Add peeled shallots/onion and sliced ginger. Bring to a boil, then simmer covered for 2 hours, skimming as needed.\r\n\r\nStep 3: Cook and prepare meat\r\nKnuckles finish in ~1 hour, shanks in 1½ hours, tendons in ~2 hours. Cool in the fridge or ice bath, then slice into serving pieces.\r\n\r\nStep 4: Season stock\r\nRemove solids, then add chicken stock powder, fish sauce, salt, rock sugar, and shrimp paste (whisk paste with stock first to avoid clumps).\r\n\r\nStep 5: Make sate sauce\r\nHeat oil, sauté shallots and lemongrass 10 seconds, then add garlic, chili, and Bun Bo Hue seasoning for 5 seconds. Add fish sauce, sugar, and stir into stock (or add to bowls individually for less spice).\r\n\r\nStep 6: Prepare noodles\r\nBoil ~20 minutes until soft, drain, and rinse with cold water.\r\n\r\nStep 7: Assemble\r\nAdd noodles to bowls, top with sliced meats, ham, and optional pork blood cubes. Pour hot broth, garnish with green onion and cilantro. Serve with herbs, lime, shrimp paste, and sate sauce on the side.",
+    "notes": "1. Balance the broth: The key to Bun Bo Hue is achieving a perfect harmony of spicy, salty, sour, and umami flavors. Adjust chili oil, fish sauce, and lime juice to taste.\r\n\r\n2. Use fresh herbs: Vietnamese coriander (rau răm), banana blossoms, and bean sprouts add authentic freshness.\r\n\r\n3. Choose your spice level: Traditionally, Bun Bo Hue is quite spicy, but you can control the heat by adjusting the amount of chili paste.\r\n\r\n4. Prepare the meat properly: Simmer beef shank, pork hock, and oxtail slowly to make the broth rich and tender.\r\n\r\n5. Serve immediately: The dish tastes best when the noodles, broth, and toppings are combined right before eating to keep textures fresh.",
+    "image": "dish/Bun-Bo-Hue.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 10,
+  "fields": {
+    "name": "Bun Cha (Grilled Pork with Noodles)",
+    "category": "Noodle",
+    "description": "Bun cha is a classic Vietnamese dish featuring smoky grilled pork served with fresh rice noodles, fragrant herbs, and a sweet-sour dipping sauce. The pork, often marinated in fish sauce, garlic, and sugar, is grilled over charcoal for a rich, caramelized flavor. Diners combine the noodles, herbs, and pork in the sauce, creating a refreshing yet savory bite. Originating from Hanoi, bún chả is a beloved street food that perfectly balances taste and texture.",
+    "instructions": "Step 1: In a small saucepan, add 1/4 cup of sugar and 3 tablespoons of water. Bring to a boil. Lower the heat to medium, continue to simmer. You will see a lot of bubbles on the surface. The mixture will then turn from clear to yellow, and get darker as you simmer it. Reduce the heat if needed. Keep watching closely, until it has a slightly dark caramel color, turn off the heat and carefully add 1 1/2 tablespoons of water. Swirl the saucepan to combine and remove it from the stove. Set aside.\r\n\r\nStep 2: In a mixing bowl, add the ground pork, caramel sauce and all other ingredients for the pork meatballs. Mix for a couple of minutes to combine thoroughly. Set aside for 10-15 minutes or marinate in the refrigerator for 1-2 hours for tastier results.\r\n\r\nStep 3: To make the dipping sauce, whisk together lime juice, sugar, water, and fish sauce in a bowl. Adjust to taste. Add garlic, and add thinly sliced carrots and green papaya if using. Set aside.\r\n\r\nStep 4: Prepare vermicelli noodles according to package instructions. Prepare lettuce and fresh herbs.\r\n\r\nStep 5: Heat the grill pan (or preheat gas grill/charcoal grill if that’s what you use to cook the meatballs). Shape the marinated pork into small meatballs. Once the pan is hot, grill them in a single layer until fully cooked\r\n.\r\nStep 6: Put the grilled meatballs in the the dipping sauce, serve immediately with noodles, lettuce and herbs.",
+    "notes": "1. Choose the right pork cut: For the best flavor, use a mix of pork belly and pork shoulder to balance juiciness and tenderness.\r\n\r\n2. Marinate well: Let the pork soak in a marinade of fish sauce, sugar, garlic, shallots, and pepper for at least 1–2 hours (or overnight) for a deep, authentic flavor.\r\n\r\n3. Grilling method: Traditionally, the pork is grilled over charcoal for a smoky aroma, but you can also use an oven or stovetop grill pan if charcoal isn’t available.\r\n\r\n4. Noodle texture: Serve with soft yet chewy rice vermicelli (bún) for the perfect bite.\r\n\r\n5. Dipping sauce: Prepare nước chấm with fish sauce, sugar, lime juice, water, and chili, then add pickled green papaya or carrot for crunch.\r\n\r\n6. Herbs and vegetables: Fresh herbs like perilla, coriander, and mint, along with lettuce and cucumber, help balance the richness of the grilled pork.\r\n\r\n7. Serving style: In Hanoi, bún chả is often served with the pork and dipping sauce in one bowl, and noodles and herbs on the side, so diners can mix to taste.\r\n\r\n8. Pairing tip: A side of nem rán (fried spring rolls) makes the meal even more satisfying.",
+    "image": "dish/Bun_cha.webp"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 11,
+  "fields": {
+    "name": "Cao Lau (Hoi An Noodles)",
+    "category": "Noodle",
+    "description": "Cao Lau is a signature noodle dish from Hoi An, Vietnam, known for its unique chewy noodles, smoky pork, and fresh herbs. The noodles are made with water drawn from an ancient Cham well, giving them a special texture and flavor. Served with crisp greens, aromatic herbs, and crunchy rice crackers, it offers a perfect harmony of taste and texture. This dish reflects the rich cultural blend of Vietnamese, Chinese, and Japanese influences in Hoi An cuisine.",
+    "instructions": "Step 1: Begin by preparing the pork broth. In a pot, bring water to a boil. Add in soup pork meat, onion, salt and sugar. Bring to a boil again. Remove any scum floating on the water’s surface. Once it is boiling again, bring the heat down to a low and simmer the broth for at least 2 hrs.\r\n\r\nStep 2: Meanwhile, place the pork bellies into a bowl and mix in all other marinade ingredients. Combine well until meat is evenly coated. Set aside in the refrigerator until the pork broth is ready.\r\n\r\nStep 3: Heat up some oil in a large frying pan. Lightly shake the pork bellies to remove garlic pieces. Put them into the pan, reserve the marinade. Sear the pork belly pieces until browned. Set aside. Pour in reserved marinade and add 2 ladles of pork broth. Allow to boil and bring the pork bellies back into the pan. Simmer on low heat for 1½ hrs, turning the meat constantly.\r\n\r\nStep 4: Transfer pork bellies to a cutting board then, pour in 500ml of pork broth into the pan with the marinade. Bring to a boil and season accordingly. Slice the pork bellies into smaller strips.\r\n\r\nStep 5: Cook noodles according to packet instructions without any salt. Drain and set aside. Using the same water, blanch bean sprouts if desired.\r\n\r\nStep 6: Portion out the noodles into individual serving bowls. Top with bean sprouts, lettuce, spring onions and fresh herbs. Arrange a few slices of the barbecue pork belly on top of the noodles and ladle in a scoop of Xa Xiu broth.\r\n\r\nStep 7: Serve with sambal oelek, a squeeze of fresh lime juice and crackers.",
+    "notes": "1. Use Authentic Noodles: Cao Lau noodles are traditionally made with water from Hoi An’s ancient Ba Le well and lye water, giving them a chewy texture. If unavailable, use fresh rice noodles with a slightly firm bite.\r\n\r\n2. Balance the Flavors: The dish combines savory pork, fresh herbs, and slightly sweet broth. Adjust seasoning carefully to keep this balance.\r\n\r\n3. Herb Variety Matters: Include fresh herbs like mint, basil, and lettuce for the signature freshness. Avoid skipping them—they define the dish.\r\n\r\n4. Crispy Garnish for Texture: Fried pork skin or rice crackers add a satisfying crunch, contrasting with the soft noodles and tender pork.\r\n\r\n5. Serve Immediately: Cao Lau tastes best when served fresh—once the noodles sit too long, they lose their texture.",
+    "image": "dish/Cao-Lau-Da-Nang.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 12,
+  "fields": {
+    "name": "Che Ba Mau (Three Color Dessert)",
+    "category": "Tea",
+    "description": "Che is a general category of Vietnamese dessert that encompasses puddings, soups, and drinks that are sweet and often composed of multiple components. The “ba màu” part of the name refers to the striking red, yellow, and green layers of the chè. Chè ba màu is assembled from disparate yet complementary layers: sweet red beans, yellow mung beans, pandan jelly, crushed or shaved ice, and a salty-sweet coconut sauce.",
+    "instructions": "Step 1: Soak the mung beans\r\nSoak the dried mung beans in 3 cups of water for at least 3 hours, or preferably overnight. Keep refrigerated.\r\n\r\nStep 2: Make the green layer\r\nBring 2 cups of water to a boil in a small pot over medium-high heat. Add the agar agar and 3 tablespoons sugar. Stir for 1 to 2 minutes, until dissolved. \r\nLower heat to a simmer and mix in the pandan flavoring. If your flavoring is clear (sometimes it is green), add the optional food coloring—about 4 drops for a bright green color.\r\nPour the pandan mixture into a container that’s at least 9 inches wide (like a quiche pan) and cool in the fridge for 1 to 2 hours or longer, similar to Jell-O, but firmer.\r\n\r\nStep 3: Cook the mung beans \r\nRinse the mung beans in a colander under running water, and add to a medium pot with 1 cup of water. Bring to a boil over medium-high heat. Once the pot is boiling, lower the heat to medium. Add 2 tablespoons sugar and allow to cook for 10 minutes, until the beans feel tender to the bite. \r\nLet cool, then mash with a fork or potato masher.\r\n\r\nStep 4: Slice the pandan jelly\r\nSlice the pandan jelly into thin ribbons (my preference) or 1/2-inch cubes. You can do this right in the container—no need to transfer it onto a cutting board.\r\n\r\nStep 5: Make the coconut sauce\r\nBring the coconut cream to a boil in a small pot over medium heat. Then, add 3 tablespoons sugar, the tapioca starch, and salt. Stir vigorously for 1 to 2 minutes, until the mixture thickens. It should stick to the back of your spoon, like melted ice cream. Set aside to cool.\r\n\r\nStep 6: Assemble the Three Color Dessert\r\nYou’ll build the chè ba màu in a tall clear glass. Layer in the following order: 2 tablespoons of the red bean paste, 2 tablespoons of the yellow mung bean mixture, 2 tablespoons of the green pandan jelly, and 1 cup of crushed ice. Drizzle the top of the mixture with 2 tablespoons of coconut sauce. You will have enough ingredients to assemble 4 glasses of chè ba màu. You can be flexible with this assembling, adding more or less of the ingredients to adjust the ratio to your taste. I like a pretty balanced mixture, but some people might use less of the sweet bean paste and more of the pandan jelly. You can also adjust your ice, based on preference. Serve with a tall spoon and a straw. Mix the servings or eat each layer separately. Ingredients can be refrigerated for up to one week.",
+    "notes": "1. Use Fresh Ingredients: Fresh mung beans, pandan jelly, and red beans will give better flavor, texture, and color compared to canned or old ingredients.\r\n\r\n2. Prepare Each Layer Separately: Cook each component (beans, jelly, coconut milk) individually so you can control texture and sweetness before layering.\r\n\r\n3. Chill Before Serving: Cool all ingredients and refrigerate before assembling to keep the dessert refreshing and prevent the ice from melting too quickly.\r\n\r\n4. Adjust Sweetness to Taste: You can add more or less sugar depending on your preference or replace with condensed milk for a richer flavor.\r\nLayer for Visual Appeal: Arrange the colored layers neatly in a transparent glass to highlight the three-color effect before adding crushed ice.",
+    "image": "dish/Che-Ba-Mau.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 13,
+  "fields": {
+    "name": "Com Chien (Yangzhou Fried Rice)",
+    "category": "Rice",
+    "description": "Yangzhou fried rice is also called Yangzhou fried rice with egg. It is a popular Yangzhou specialty with a long history. It’s said that it originates from a powerful minister, Yang Su, from the Sui Dynasty (581–618) and his favored dish, Sui Jin Fan (fried rice with egg). It is dazzling with many colorful ingredients. It is also a good choice to make with leftover rice.",
+    "instructions": "Step 1: Crack the eggs into a bowl and whisk them until thoroughly mixed using a wire whisk or chopsticks.\r\n\r\nStep 2: Cut the sausage into ½ cm cubes. Finely chop the mushrooms, carrots, red bell pepper, and cucumber.\r\n\r\nStep 3: Heat some cooking oil in a wok. Add the beaten eggs and fry them on a medium heat. After the eggs have set, break them up into small pieces. Remove the egg mixture from the wok and place it onto a plate.\r\n\r\nStep 4: Add some cooking oil to the wok. Add the mushrooms, corn kernels, carrots, cucumber, red bell pepper, and sausage, and stir-fry them briefly.\r\n\r\nStep 5: Add the fried egg mixture to the rest of the ingredients in the wok along with the cooked rice, and stir-fry evenly. Add some salt and continue to stir-fry until the ingredients are thoroughly mixed.\r\n\r\nStep 6: Serve the Yangzhou fried rice on a dish for sharing or into a bowl for one person.",
+    "notes": "1. Use Day-Old Rice: Leftover rice works best as it’s drier, preventing the fried rice from becoming mushy.\r\n\r\n2. Prep Ingredients First: Dice all vegetables, meat, and sausages before cooking to ensure even cooking and a uniform texture.\r\n\r\n3. High Heat Cooking: Stir-fry over high heat for a short time to achieve a slightly smoky aroma and prevent overcooking the vegetables.\r\n\r\n4. Season Gradually: Add salt, soy sauce, or other seasonings in small amounts and taste as you go to maintain balance.\r\n\r\n5. Optional Garnishes: Top with chopped green onions or fried shallots for extra flavor and color.",
+    "image": "dish/yangzhou-fried-rice.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 14,
+  "fields": {
+    "name": "Com Hen (Baby Clam Rice)",
+    "category": "Rice",
+    "description": "“Cơm hến” has evolved from a humble meal of the impoverished to a beloved dish among locals and tourists in Central Vietnam, particularly in Hue. This dish has earned acclaim for its exceptional flavors and straightforward preparation. The recipe is quite intricate, featuring ingredients such as chilled rice, clams, crispy pork fat, roasted peanuts, chili peppers, banana flowers, star fruit, green apples, mint, taro stems, fermented shrimp sauce, and the essential clam broth. The combination of these elements allows diners to experience a delightful medley of sweet, buttery, salty, sour, bitter, and intensely spicy flavors all at once.",
+    "instructions": "Step 1: Clean the Clams\r\nRinse the baby clams under cold running water to remove sand and grit.\r\nSoak in salted water for 10–15 minutes, then drain.\r\n\r\nStep 2: Cook the Clams\r\nIn a small pot, boil a little water with a pinch of salt.\r\nAdd the clams and cook just until the shells open. Drain and set aside.\r\n\r\nStep 3: Make the Aromatic Oil\r\nHeat vegetable oil in a pan over medium heat.\r\nSauté thinly sliced shallots, minced garlic, and finely chopped chili until fragrant and lightly golden.\r\n\r\nStep 4: Combine Clams and Oil\r\nAdd the cooked clams to the pan and stir gently to coat in the aromatic oil.\r\nSeason with fish sauce, salt, and black pepper.\r\n\r\nStep 5: Prepare the Rice\r\nPlace the cooked rice in individual serving bowls.\r\n\r\nStep 6: Assemble the Dish\r\nTop the rice with the cooked clams and aromatic oil mixture.\r\nGarnish with crushed roasted peanuts and fresh herbs.\r\nServe with lime wedges on the side for squeezing over the dish.",
+    "notes": "1. Clam Selection: Choose fresh baby clams with tightly closed shells. Avoid any clams that are cracked or already open. Fresh clams make the dish sweeter and less gritty.\r\n\r\n2. Cleaning Clams: Soaking clams in salted water helps to expel sand. You can repeat this step once or twice if the clams are particularly sandy.\r\n\r\n3. Rice Texture: Use freshly cooked rice that is slightly cooled, or day-old rice, for better texture. Avoid freshly steamed hot rice as it can become mushy when mixed with the clams.\r\n\r\n4. Aromatic Oil: Frying shallots and garlic until golden enhances the flavor. Don’t burn them, as it will make the dish bitter.\r\n\r\n5. Seasoning: Adjust fish sauce, salt, and pepper according to taste. Start with small amounts and gradually add more.\r\n\r\n6. Serving Suggestion: Serve with fresh herbs (cilantro, mint, Vietnamese coriander) and lime wedges to brighten the flavor. Optional crushed peanuts add a crunchy texture contrast.\r\n\r\n7. Make-Ahead Tip: You can prepare the clams and aromatic oil a few hours ahead and store them separately in the fridge. Assemble just before serving to keep the flavors fresh.\r\n\r\n8. Optional Additions: Some variations include shredded fried shallots or a light drizzle of chili oil for added depth and aroma.",
+    "image": "dish/Com-hen.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 15,
+  "fields": {
+    "name": "Com Suon Nuong (Grilled Pork Rice)",
+    "category": "Rice",
+    "description": "Com Suon Nuong (Grilled Pork Rice) is a classic Vietnamese dish featuring tender, marinated pork chops grilled to perfection. The savory-sweet flavors of lemongrass, garlic, and fish sauce enhance the juicy meat. Served over steamed rice with fresh herbs and pickled vegetables, it’s a fragrant and satisfying meal. Often accompanied by a drizzle of nuoc cham dipping sauce for a bright, tangy finish.",
+    "instructions": "",
+    "notes": "",
+    "image": "dish/Com-suon-nuong.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 16,
+  "fields": {
+    "name": "Com Tam (Broken Rice)",
+    "category": "Rice",
+    "description": "Com Tam (Broken Rice) is a traditional Vietnamese dish made with fractured grains of rice, giving it a unique, slightly chewy texture. Typically served with grilled pork chops, a fried egg, and fresh herbs, it offers a balance of savory, sweet, and aromatic flavors. Pickled vegetables and nuoc cham sauce add tanginess and brightness to the dish. This hearty and flavorful meal is a beloved staple in Vietnamese street food culture.",
+    "instructions": "Step 1: Place all dipping sauce ingredients in a bowl and mix well until sugar is dissolved.\r\n\r\nStep 2: Tenderize the pork chops until even thickness. Mix the remaining ingredients until well-combined. Coat the pork chops with the sauce and marinade for at least 1 hr or overnight. Heat a grill or frying pan with oil. Grill the meat until done, about 1-2 mins on each side. Remove and set aside.\r\n\r\nStep 3: Set 2 egg yolks aside, add the remaining eggs into a bowl and beat well.Add the rest of the meatloaf ingredients and mix well. Grease a square or loaf tin and place the mixture into the tin. \r\n\r\nStep 4: Spread evenly and steam covered for 30 mins. Spread reserved egg yolks on the top of the meatloaf and steam uncovered for 5 min. Remove and let cool before slicing.\r\n\r\nStep 5: In a serving plate, place the broken rice, grilled pork chop, meatloaf slice, fried egg, shredded pork skin, cucumber slices and pickled carrot and radish slices. Garnish with sautéed spring onion and serve with dipping sauce.",
+    "notes": "1. Choose the right rice: Use genuine broken rice for the authentic chewy texture; if unavailable, slightly overcook regular rice and break it up with a spoon.\r\n\r\n2. Marinate the meat well: Allow pork chops or other proteins to marinate for at least 2–4 hours (overnight if possible) for maximum flavor.\r\n\r\n3. Cook pork on high heat: Grill or pan-fry quickly over medium-high heat to create a smoky, caramelized crust while keeping the inside juicy.\r\n\r\n4. Nuoc cham balance: Adjust the fish sauce dressing to your taste — balance sweet, sour, salty, and spicy according to preference.\r\n\r\n5. Egg perfection: For the fried egg topping, keep the yolk runny so it can mix with the rice for extra richness.\r\n\r\n6. Pickled veggies: Make quick pickled daikon and carrots in advance; they add a refreshing crunch that balances the rich meat.\r\n\r\n7. Serving tip: Serve hot with plenty of herbs, cucumber slices, and a side of soup broth for a traditional touch.",
+    "image": "dish/Com-tam.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 17,
+  "fields": {
+    "name": "Goi Cuon (Fresh Spring Rolls)",
+    "category": "Rolls",
+    "description": "Gỏi cuốn (Fresh Spring Rolls) are light, healthy Vietnamese rolls wrapped in soft rice paper and packed with shrimp, pork, vermicelli noodles, and fresh herbs.They’re typically served fresh (not fried) and paired with a savory peanut or hoisin dipping sauce.Refreshing and versatile, they can be customized with various proteins and vegetables.Perfect as an appetizer, snack, or light meal, especially in warmer weather.",
+    "instructions": "Step 1: Heat the oil in a small saucepan over low heat. Add the minced garlic and cook until golden brown. Add the hoisin sauce, water, peanut butter and sugar. Stir well to combine. Bring to a simmer and cook for 5 to 8 more minutes or until slightly thickened. Taste and adjust the seasoning, if desired. Spoon the sauce into a bowl and garnish with the crushed peanuts. Set aside.\r\n\r\nStep 2: Cook the rice noodles in boiling water for 3 to 4 minutes or just until tender. Rinse under cold water then drain well. Set aside.\r\n\r\nStep 3: Place the rice noodles, lettuce, prawns, basil, cilantro, mint, carrot and pork on a platter or in small bowls at the table where you will assemble the spring rolls. Have a large wooden cutting board or big plate on hand for rolling. In a bowl or pan large enough to accommodate the rice paper, add room-temperature water.\r\n\r\nStep 4: To assemble the rolls, dip one sheet of rice paper into the water, submerging the paper entirely. Remove the rice paper immediately, shake off any excess water and lay it flat on the cutting board or platter. Place some chopped lettuce on the bottom edge of the rice paper and three prawns side by side above the lettuce. Leave about 2 inches (5 cm) on either side.\r\n\r\nStep 5: Place a couple of leaves from any or all of the herbs, a few carrot slices and a small portion of the rice noodles on top of the lettuce. Place a long thin slice of the pork on top of the prawns.\r\n\r\nStep 6: Roll the bottom edge of the rice paper up over the fillings, then fold both sides into the middle. Roll again until you reach the top edge of the rice paper then place in a large platter, seam side down. Repeat until all the ingredients are all used up. Serve with the peanut sauce on the side.",
+    "notes": "1. Rice paper size: You can use smaller rice paper to roll more compactly. If using small ones, reduce the amount of filling to avoid tearing the cake.\r\n\r\n2. Vegetarian version: Replace protein with tofu, mushrooms, or your favorite vegetarian ingredients. Retains the flavor but suitable for vegetarians.\r\n\r\n3. Enjoy now: Should be eaten during the day to keep the rice paper soft and chewy. Rice paper can easily become dry or tough if left for too long and is difficult to eat.\r\n\r\n4. Temporary storage: If not eating immediately, cover the roll with a lightly damp cloth to keep it moist. Avoid making the towel too wet as it may make the rice paper soggy.\r\n\r\n5. Customizable materials: Herbs, lettuce, or fruits like mango/papaya can be added for a refreshing taste. Try different dipping sauces (sweet and sour fish sauce, peanut sauce, ginger soy sauce) for a change.",
+    "image": "dish/Goi-cuon.jpg"
+  }
+},
+{
+  "model": "dish.dish",
+  "pk": 18,
+  "fields": {
+    "name": "Xoi Vo (Purple Sticky Rice)",
+    "category": "Sticky Rice",
+    "description": "Xôi Vó is purple sticky rice steamed with coconut milk and sugar that’s topped with freshly grated coconuts, roasted peanuts, and a sweet and savory mixture of roasted sesame seeds, sugar, and salt (muối mè).",
+    "instructions": "Step 1: Make the magenta liquid\r\nIn a small pot, add water and magenta leaves and stems. Bring the mixture to a boil and cook on a low simmer for 10 minutes. Strain out leaves/stems and discard. Set aside. If you don’t have fresh magenta leaves, mix 3/4 cup water with 1/2 teaspoon ube extract.\r\n\r\nStep 2: Wash the rice\r\nRinse sweet rice in a small colander or sieve until water runs clear.  Add washed rice to the inner pot of the rice cooker.\r\n\r\nStep 3: Prepare the rice\r\nAdd 3/4 cup magenta or ube liquid to the rice. Mix in coconut milk and salt until evenly combined. Select the sweet rice option, if available, or plain/regular on the rice cooker and press start. Once the rice is done, gently mix in the sugar into the hot rice.\r\n\r\nStep 4: Prepare the toppings\r\nTo a small bowl, mix together toasted white sesame seeds, salt and sugar until evenly combined. Set aside.\r\n\r\nStep 5: Serve\r\nWhen ready to serve, divide the sticky purple rice into individual servings (about 4). Top each serving with the coarsely chopped toasted peanuts, a sprinkle of sesame seed mixture, and grated coconut and enjoy.",
+    "notes": "1. Ingredient Substitution: If an ingredient is unavailable, choose the closest substitute in flavor and texture to keep the dish authentic.\r\n\r\n2. Flavor Adjustment: Taste as you cook and adjust seasonings gradually for a balanced flavor profile.\r\n\r\n3. Cooking Order: Follow the recipe steps in sequence to preserve the intended taste and texture.\r\n\r\n4. Serving Suggestion: Serve immediately after cooking for the best aroma and freshness.",
+    "image": "dish/xoi-vo.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 3,
+  "fields": {
+    "name": "Beef bones",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "10.00",
+    "image": "ingredient/Beef_bones.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 4,
+  "fields": {
+    "name": "Beef brisket or shank",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "12.00",
+    "image": "ingredient/Beef_brisket_or_shank.png"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 5,
+  "fields": {
+    "name": "Rice noodles (Bánh phở)",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/Rice_noodles_Bánh_phở.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 6,
+  "fields": {
+    "name": "Grilled onions",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/grilled-onions.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 7,
+  "fields": {
+    "name": "Grilled ginger",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/Grilled_ginger.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 8,
+  "fields": {
+    "name": "Pho spice mix",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "1.00",
+    "image": "ingredient/Pho_spice_mix.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 9,
+  "fields": {
+    "name": "Fish sauce",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "5.00",
+    "image": "ingredient/Fish_sauce.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 10,
+  "fields": {
+    "name": "Rock sugar",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "4.00",
+    "image": "ingredient/Rock_sugar.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 11,
+  "fields": {
+    "name": "Salt",
+    "category": "Origin",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/Salt.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 12,
+  "fields": {
+    "name": "牛骨",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "4.00",
+    "image": "ingredient/牛骨.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 13,
+  "fields": {
+    "name": "バラ肉ブロック",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "6.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 14,
+  "fields": {
+    "name": "ビーフン",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "10.00",
+    "image": "ingredient/フレッシュライスヌードルfuresshu_raisu_nūdoru.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 15,
+  "fields": {
+    "name": "玉ねぎ",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "10.00",
+    "image": "ingredient/玉ねぎtamanegi.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 16,
+  "fields": {
+    "name": "生姜",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 17,
+  "fields": {
+    "name": "ナンプラー",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 18,
+  "fields": {
+    "name": "氷砂糖",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 19,
+  "fields": {
+    "name": "氷砂糖",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 20,
+  "fields": {
+    "name": "Tapioca starch",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 21,
+  "fields": {
+    "name": "Rice flour",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 22,
+  "fields": {
+    "name": "Sugar",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 23,
+  "fields": {
+    "name": "Vanilla sugar",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 24,
+  "fields": {
+    "name": "Salt",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 25,
+  "fields": {
+    "name": "Warm water",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 26,
+  "fields": {
+    "name": "Yellow food coloring",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 27,
+  "fields": {
+    "name": "Non-stick cooking spray",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 28,
+  "fields": {
+    "name": "Coconut milk",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 29,
+  "fields": {
+    "name": "タピオカでん粉",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "5.00",
+    "image": "ingredient/タピオカでん粉_tapioka_denpun.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 30,
+  "fields": {
+    "name": "上新粉",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/上新粉_jōshinko.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 31,
+  "fields": {
+    "name": "砂糖",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.00",
+    "image": "ingredient/砂糖_satō.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 32,
+  "fields": {
+    "name": "バニラシュガー",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "4.00",
+    "image": "ingredient/バニラシュガー_banira_shugā.jpeg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 33,
+  "fields": {
+    "name": "塩",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.00",
+    "image": "ingredient/塩_shio.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 34,
+  "fields": {
+    "name": "黄色の食用色素",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/黄色の食用色素_kiiro_no_shokuyō_shikiso.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 35,
+  "fields": {
+    "name": "青バナナを追熟",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/青バナナを追熟_aobanana_o_tsuijuku.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 36,
+  "fields": {
+    "name": "クッキングスプレー",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "4.00",
+    "image": "ingredient/クッキングスプレー_kukkingu_supurē.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 37,
+  "fields": {
+    "name": "サラダ油",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/サラダ油_sarada_abura.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 38,
+  "fields": {
+    "name": "ココナッツミルク",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/ココナッツミルク_kokonattsu_miruku.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 39,
+  "fields": {
+    "name": "Egg",
+    "category": "Origin",
+    "quantity": null,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 40,
+  "fields": {
+    "name": "Condensed milk",
+    "category": "Origin",
+    "quantity": null,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 41,
+  "fields": {
+    "name": "Sugar",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 42,
+  "fields": {
+    "name": "Water",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 43,
+  "fields": {
+    "name": "卵",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.70",
+    "image": "ingredient/卵_Tamago.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 44,
+  "fields": {
+    "name": "牛乳",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.70",
+    "image": "ingredient/牛乳_Gyuunyuu.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 45,
+  "fields": {
+    "name": "生クリーム",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/生クリーム_Nama-kuriimu.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 46,
+  "fields": {
+    "name": "練乳",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.50",
+    "image": "ingredient/練乳_Rennyuu.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 47,
+  "fields": {
+    "name": "練乳",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/砂糖_satō_yVBfPK8.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 48,
+  "fields": {
+    "name": "Peeled split mung bean",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 49,
+  "fields": {
+    "name": "Salt",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 50,
+  "fields": {
+    "name": "Water",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 51,
+  "fields": {
+    "name": "Green onions, divided",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 52,
+  "fields": {
+    "name": "Ground pork",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 53,
+  "fields": {
+    "name": "Vegetable oil",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 54,
+  "fields": {
+    "name": "Glutinous/sweet rice flour",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 55,
+  "fields": {
+    "name": "Toasted shrimp flakes",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 56,
+  "fields": {
+    "name": "Carrot and radish pickles",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 57,
+  "fields": {
+    "name": "Fish sauce dipping sauce",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 58,
+  "fields": {
+    "name": "皮むき緑豆",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/皮むき緑豆_kawa-muki_ryokutō.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 59,
+  "fields": {
+    "name": "塩",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "1.00",
+    "image": "ingredient/塩_shio_hmVWJQj.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 60,
+  "fields": {
+    "name": "青ねぎ",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/青ねぎ_ao-negi.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 61,
+  "fields": {
+    "name": "豚ひき肉",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "5.00",
+    "image": "ingredient/豚ひき肉_buta_hikiniku.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 62,
+  "fields": {
+    "name": "エシャロット",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/エシャロット_esharotto.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 63,
+  "fields": {
+    "name": "白こしょう",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "2.00",
+    "image": "ingredient/白こしょう_shiro_koshō.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 64,
+  "fields": {
+    "name": "サラダ油",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "3.00",
+    "image": "ingredient/サラダ油_sarada_abura_rOkOeNO.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 65,
+  "fields": {
+    "name": "もち米粉",
+    "category": "Alter",
+    "quantity": 10,
+    "price": "4.00",
+    "image": "ingredient/もち米粉_mochi_komeko.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 66,
+  "fields": {
+    "name": "Minced beef",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 67,
+  "fields": {
+    "name": "Fresh red chilli, finely sliced",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 68,
+  "fields": {
+    "name": "Soy sauce",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 69,
+  "fields": {
+    "name": "BBQ sauce",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 70,
+  "fields": {
+    "name": "Carrot, peeled into ribbons",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 71,
+  "fields": {
+    "name": "Cucumber, sliced",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 72,
+  "fields": {
+    "name": "Hoisin sauce",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 73,
+  "fields": {
+    "name": "Mayonnaise",
+    "category": "Origin",
+    "quantity": 0,
+    "price": "0.00",
+    "image": ""
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 74,
+  "fields": {
+    "name": "牛ひき肉",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "5.00",
+    "image": "ingredient/牛ひき肉_Gyū_hikiniku.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 75,
+  "fields": {
+    "name": "赤唐辛子",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "1.00",
+    "image": "ingredient/赤唐辛子_Aka_tōgarashi.jpeg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 76,
+  "fields": {
+    "name": "醤油",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "2.00",
+    "image": "ingredient/醤油_Shōyu.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 77,
+  "fields": {
+    "name": "ライムの皮",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "1.00",
+    "image": "ingredient/ライムの皮_Raimu_no_kawa.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 78,
+  "fields": {
+    "name": "バーベキューソース",
+    "category": "Alter",
+    "quantity": 1,
+    "price": "1.00",
+    "image": "ingredient/バーベキューソース_Bābekyū_sōsu.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 79,
+  "fields": {
+    "name": "きゅうり",
+    "category": "Alter",
+    "quantity": 2,
+    "price": "1.00",
+    "image": "ingredient/きゅうり_Kyūri.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 80,
+  "fields": {
+    "name": "ホワイトビネガ",
+    "category": "Alter",
+    "quantity": 2,
+    "price": "2.00",
+    "image": "ingredient/ホワイトビネガー_Howaito_binegā.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 81,
+  "fields": {
+    "name": "マヨネーズ",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "2.00",
+    "image": "ingredient/マヨネーズ_Mayonēzu.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 82,
+  "fields": {
+    "name": "生姜",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "2.00",
+    "image": "ingredient/生姜shōga.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 83,
+  "fields": {
+    "name": "シナモンスティック",
+    "category": "Alter",
+    "quantity": 2,
+    "price": "2.00",
+    "image": "ingredient/シナモンスティックshinamon_sutikku.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 84,
+  "fields": {
+    "name": "牛肉",
+    "category": "Alter",
+    "quantity": 3,
+    "price": "10.00",
+    "image": "ingredient/牛もも肉薄切りgyūmomniku_usugiri.webp"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 85,
+  "fields": {
+    "name": "味の素",
+    "category": "Alter",
+    "quantity": 2,
+    "price": "2.00",
+    "image": "ingredient/味の素ajinomoto.jpg"
+  }
+},
+{
+  "model": "dish.ingredient",
+  "pk": 86,
+  "fields": {
+    "name": "シラチャーソース",
+    "category": "Alter",
+    "quantity": 2,
+    "price": "4.00",
+    "image": "ingredient/シラチャーソースshirachā_sōsu.jpg"
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 1,
+  "fields": {
+    "dish": 3,
+    "ingredient": 3
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 2,
+  "fields": {
+    "dish": 3,
+    "ingredient": 4
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 3,
+  "fields": {
+    "dish": 3,
+    "ingredient": 5
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 4,
+  "fields": {
+    "dish": 3,
+    "ingredient": 6
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 5,
+  "fields": {
+    "dish": 3,
+    "ingredient": 7
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 6,
+  "fields": {
+    "dish": 3,
+    "ingredient": 8
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 7,
+  "fields": {
+    "dish": 3,
+    "ingredient": 9
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 8,
+  "fields": {
+    "dish": 3,
+    "ingredient": 10
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 10,
+  "fields": {
+    "dish": 3,
+    "ingredient": 12
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 11,
+  "fields": {
+    "dish": 3,
+    "ingredient": 14
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 12,
+  "fields": {
+    "dish": 3,
+    "ingredient": 15
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 13,
+  "fields": {
+    "dish": 5,
+    "ingredient": 20
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 14,
+  "fields": {
+    "dish": 5,
+    "ingredient": 21
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 15,
+  "fields": {
+    "dish": 5,
+    "ingredient": 22
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 16,
+  "fields": {
+    "dish": 5,
+    "ingredient": 23
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 17,
+  "fields": {
+    "dish": 5,
+    "ingredient": 24
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 18,
+  "fields": {
+    "dish": 5,
+    "ingredient": 25
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 19,
+  "fields": {
+    "dish": 5,
+    "ingredient": 26
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 20,
+  "fields": {
+    "dish": 5,
+    "ingredient": 27
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 21,
+  "fields": {
+    "dish": 5,
+    "ingredient": 28
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 22,
+  "fields": {
+    "dish": 5,
+    "ingredient": 29
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 23,
+  "fields": {
+    "dish": 5,
+    "ingredient": 30
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 24,
+  "fields": {
+    "dish": 5,
+    "ingredient": 31
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 25,
+  "fields": {
+    "dish": 5,
+    "ingredient": 32
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 27,
+  "fields": {
+    "dish": 5,
+    "ingredient": 34
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 28,
+  "fields": {
+    "dish": 5,
+    "ingredient": 35
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 29,
+  "fields": {
+    "dish": 5,
+    "ingredient": 36
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 30,
+  "fields": {
+    "dish": 5,
+    "ingredient": 37
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 31,
+  "fields": {
+    "dish": 5,
+    "ingredient": 38
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 32,
+  "fields": {
+    "dish": 6,
+    "ingredient": 39
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 33,
+  "fields": {
+    "dish": 6,
+    "ingredient": 40
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 34,
+  "fields": {
+    "dish": 6,
+    "ingredient": 41
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 35,
+  "fields": {
+    "dish": 6,
+    "ingredient": 42
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 36,
+  "fields": {
+    "dish": 6,
+    "ingredient": 43
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 37,
+  "fields": {
+    "dish": 6,
+    "ingredient": 44
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 38,
+  "fields": {
+    "dish": 6,
+    "ingredient": 45
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 39,
+  "fields": {
+    "dish": 6,
+    "ingredient": 46
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 40,
+  "fields": {
+    "dish": 6,
+    "ingredient": 47
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 41,
+  "fields": {
+    "dish": 7,
+    "ingredient": 48
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 42,
+  "fields": {
+    "dish": 7,
+    "ingredient": 49
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 43,
+  "fields": {
+    "dish": 7,
+    "ingredient": 50
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 44,
+  "fields": {
+    "dish": 7,
+    "ingredient": 51
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 45,
+  "fields": {
+    "dish": 7,
+    "ingredient": 52
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 46,
+  "fields": {
+    "dish": 7,
+    "ingredient": 53
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 47,
+  "fields": {
+    "dish": 7,
+    "ingredient": 54
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 48,
+  "fields": {
+    "dish": 7,
+    "ingredient": 55
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 49,
+  "fields": {
+    "dish": 7,
+    "ingredient": 59
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 50,
+  "fields": {
+    "dish": 7,
+    "ingredient": 60
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 51,
+  "fields": {
+    "dish": 7,
+    "ingredient": 61
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 52,
+  "fields": {
+    "dish": 7,
+    "ingredient": 62
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 53,
+  "fields": {
+    "dish": 7,
+    "ingredient": 63
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 54,
+  "fields": {
+    "dish": 7,
+    "ingredient": 64
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 55,
+  "fields": {
+    "dish": 7,
+    "ingredient": 65
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 56,
+  "fields": {
+    "dish": 4,
+    "ingredient": 66
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 57,
+  "fields": {
+    "dish": 4,
+    "ingredient": 67
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 58,
+  "fields": {
+    "dish": 4,
+    "ingredient": 68
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 59,
+  "fields": {
+    "dish": 4,
+    "ingredient": 69
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 60,
+  "fields": {
+    "dish": 4,
+    "ingredient": 70
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 61,
+  "fields": {
+    "dish": 4,
+    "ingredient": 71
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 62,
+  "fields": {
+    "dish": 4,
+    "ingredient": 72
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 63,
+  "fields": {
+    "dish": 4,
+    "ingredient": 73
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 64,
+  "fields": {
+    "dish": 4,
+    "ingredient": 77
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 65,
+  "fields": {
+    "dish": 4,
+    "ingredient": 78
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 66,
+  "fields": {
+    "dish": 4,
+    "ingredient": 79
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 67,
+  "fields": {
+    "dish": 4,
+    "ingredient": 80
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 68,
+  "fields": {
+    "dish": 4,
+    "ingredient": 81
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 69,
+  "fields": {
+    "dish": 3,
+    "ingredient": 82
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 70,
+  "fields": {
+    "dish": 3,
+    "ingredient": 83
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 71,
+  "fields": {
+    "dish": 3,
+    "ingredient": 84
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 72,
+  "fields": {
+    "dish": 3,
+    "ingredient": 85
+  }
+},
+{
+  "model": "dish.dishingredient",
+  "pk": 73,
+  "fields": {
+    "dish": 3,
+    "ingredient": 86
+  }
+}
+]
